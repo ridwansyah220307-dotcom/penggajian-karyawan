@@ -24,3 +24,11 @@ Aplikasi berbasis PHP dan MySQL untuk mengelola data penggajian karyawan.
 3. Simpan folder project di `htdocs`.
 4. Import database melalui phpMyAdmin.
 5. Buka `http://localhost/penggajian-karyawan/` di browser.
+
+## Struktur Folder
+
+- config/ : Mengatur koneksi database.
+- config/classes/ : Menyimpan class untuk pengolahan data.
+- pages/ : Menyimpan halaman pengelolaan aplikasi.
+- index.php : Halaman dashboard utama.
+- slip_gaji.php : Halaman cetak slip gaji.
