@@ -32,3 +32,13 @@ Aplikasi berbasis PHP dan MySQL untuk mengelola data penggajian karyawan.
 - pages/ : Menyimpan halaman pengelolaan aplikasi.
 - index.php : Halaman dashboard utama.
 - slip_gaji.php : Halaman cetak slip gaji.
+
+## Alur Penggunaan Aplikasi
+
+1. Jalankan Apache dan MySQL melalui XAMPP.
+2. Buka aplikasi melalui browser.
+3. Masuk ke halaman dashboard.
+4. Kelola data karyawan dan jabatan.
+5. Masukkan data penggajian karyawan.
+6. Lihat laporan gaji berdasarkan bulan dan tahun.
+7. Cetak laporan atau slip gaji.
