@@ -35,7 +35,7 @@ $totalGaji = mysqli_fetch_assoc($queryGaji)['total'] ?? 0;
             <a href="pages/penggajian.php" class="d-block text-white mb-3">Penggajian</a>
             <a href="pages/laporan_gaji.php" class="d-block text-white mb-3">Laporan Gaji</a>
         </div>
-
+  
         <div class="col-md-10 p-4">
 
             <h3>Dashboard</h3>
